@@ -144,7 +144,7 @@
                     "sha256": "6e7854b2de12ac155ec78d3804e3af184466992ec2125faac98ea127d2a3e5de"
                   }
                 ],
-                "build_time": "2026-11-28T16:20:54Z",
+                "build_time": "2026-11-28T16:21:28Z",
                 "capabilities": [
                   "panel.agents",
                   "agents.chat",
@@ -159,7 +159,7 @@
                   "contracts"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-28T16:20:54Z",
+                "published_at": "2026-11-28T16:21:28Z",
                 "schema_version": "1",
                 "service": "agents",
                 "tag": "release-2026.11.28-a7f4841",
@@ -202,7 +202,7 @@
               "sha256": "6599183d6f06a805a9066e126dae65acae1e6b72821642e26a01322ec57d72ea"
             }
           },
-          "published_at": "2026-11-28T16:20:57Z",
+          "published_at": "2026-11-28T16:21:30Z",
           "tag": "release-2026.11.28-a7f4841"
         }
       }
@@ -242,7 +242,7 @@
                     "sha256": "22b0d5aeb1da59f69b087e576425341f3e2c16bcc393abdf1ee739c15af7e449"
                   }
                 ],
-                "build_time": "2026-11-28T16:20:54Z",
+                "build_time": "2026-11-28T16:21:28Z",
                 "capabilities": [
                   "panel.clients",
                   "clients.read",
@@ -253,7 +253,7 @@
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-28T16:20:54Z",
+                "published_at": "2026-11-28T16:21:28Z",
                 "schema_version": "1",
                 "service": "clients",
                 "tag": "release-2026.11.28-a7f4841",
@@ -322,7 +322,7 @@
               "sha256": "06e923b1f3d052cdf177ed106e720c4e615b6b8aea3c63330b55f26e88211937"
             }
           },
-          "published_at": "2026-11-28T16:20:57Z",
+          "published_at": "2026-11-28T16:21:30Z",
           "tag": "release-2026.11.28-a7f4841"
         }
       }
@@ -362,7 +362,7 @@
                     "sha256": "8da5bf0335371443fc922f6595b2347bbc55f948cf4d703e20b7854dc8e024de"
                   }
                 ],
-                "build_time": "2026-11-28T16:20:54Z",
+                "build_time": "2026-11-28T16:21:28Z",
                 "capabilities": [
                   "panel.contracts",
                   "contracts.read"
@@ -373,7 +373,7 @@
                   "clients"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-28T16:20:54Z",
+                "published_at": "2026-11-28T16:21:28Z",
                 "schema_version": "1",
                 "service": "contracts",
                 "tag": "release-2026.11.28-a7f4841",
@@ -442,7 +442,7 @@
               "sha256": "a40def896c07b3e9fa723066d8e8b8a8f49a227357cdf35a137677c0ec54c0e0"
             }
           },
-          "published_at": "2026-11-28T16:20:57Z",
+          "published_at": "2026-11-28T16:21:30Z",
           "tag": "release-2026.11.28-a7f4841"
         }
       }
@@ -465,7 +465,7 @@
                     "sha256": "14a95a82ffc871acc36d82bb1da5e43406c0fe11b9265049e69eaabbb7bdc822"
                   }
                 ],
-                "build_time": "2026-11-28T16:20:54Z",
+                "build_time": "2026-11-28T16:21:28Z",
                 "capabilities": [
                   "panel.kanban",
                   "kanban.read"
@@ -475,7 +475,7 @@
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-28T16:20:54Z",
+                "published_at": "2026-11-28T16:21:28Z",
                 "schema_version": "1",
                 "service": "kanban",
                 "tag": "release-2026.11.28-a7f4841",
@@ -513,7 +513,7 @@
               "sha256": "ce0332af6bf48062cb66ae2922a3b0401d5b0738b80cac70ac88080ff4fcfe30"
             }
           },
-          "published_at": "2026-11-28T16:20:57Z",
+          "published_at": "2026-11-28T16:21:30Z",
           "tag": "release-2026.11.28-a7f4841"
         }
       }
@@ -671,7 +671,7 @@
                     "sha256": "ea8b0e065385ad92518e7b19fbb177b572b898b098356adb560d5d961216361d"
                   }
                 ],
-                "build_time": "2026-11-28T16:20:54Z",
+                "build_time": "2026-11-28T16:21:28Z",
                 "capabilities": [
                   "panel.tracking",
                   "tracking.read",
@@ -682,7 +682,7 @@
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-28T16:20:54Z",
+                "published_at": "2026-11-28T16:21:28Z",
                 "schema_version": "1",
                 "service": "tracking",
                 "tag": "release-2026.11.28-a7f4841",
@@ -726,12 +726,12 @@
               "sha256": "f06285f5080d9741266b7402169255120649a2c191f9663f3c6105412228fe8b"
             }
           },
-          "published_at": "2026-11-28T16:20:57Z",
+          "published_at": "2026-11-28T16:21:30Z",
           "tag": "release-2026.11.28-a7f4841"
         }
       }
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:20:57Z"
+  "updated_at": "2026-11-28T16:21:30Z"
 }
