@@ -130,7 +130,7 @@
           "tag": "release-2026.11.23-d82364f"
         },
         "0.2.1": {
-          "commit": "7dc3c5c",
+          "commit": "bd9b7a2",
           "notes": "System Packages: read model em DB com reconciliação a partir do JSON operacional, catálogo GitHub com `notes`, lifecycle de serviços, resolver GraphQL aditivo, runtime Docker/systemd, footer e tela de pacotes no front.",
           "platforms": {
             "amd64-linux": {
@@ -141,10 +141,10 @@
                   {
                     "name": "provedorx-agents-v0.2.1-amd64-linux",
                     "platform": "amd64-linux",
-                    "sha256": "ab63bf1248e662e904b59d5707ffe4afe56d6e4eb73358b95f5a911ed09725a8"
+                    "sha256": "93501abaa51f8d1ec7a9f124ee5a2af7bddea53e0130b7d67ac7b643efe3857b"
                   }
                 ],
-                "build_time": "2026-11-30T09:09:00Z",
+                "build_time": "2026-11-30T16:45:22Z",
                 "capabilities": [
                   "panel.agents",
                   "agents.chat",
@@ -152,20 +152,20 @@
                   "agents.support",
                   "bot.agent"
                 ],
-                "commit": "7dc3c5c8",
+                "commit": "bd9b7a22",
                 "depends_on": [
                   "gateway",
                   "clients",
                   "contracts"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-30T09:09:00Z",
+                "published_at": "2026-11-30T16:45:22Z",
                 "schema_version": "1",
                 "service": "agents",
-                "tag": "release-2026.11.30-7dc3c5c",
+                "tag": "release-2026.11.30-bd9b7a2",
                 "version": "0.2.1"
               },
-              "sha256": "ab63bf1248e662e904b59d5707ffe4afe56d6e4eb73358b95f5a911ed09725a8"
+              "sha256": "93501abaa51f8d1ec7a9f124ee5a2af7bddea53e0130b7d67ac7b643efe3857b"
             },
             "arm64-linux": {
               "artifact": "provedorx-agents-v0.2.1-arm64-linux",
@@ -202,8 +202,8 @@
               "sha256": "7eb650f567a464618c5ebaa8aa3f3a565c37496d07b74dbb980eb7cc1cc25a15"
             }
           },
-          "published_at": "2026-11-30T09:09:01Z",
-          "tag": "release-2026.11.30-7dc3c5c"
+          "published_at": "2026-11-30T16:45:24Z",
+          "tag": "release-2026.11.30-bd9b7a2"
         }
       }
     },
@@ -228,7 +228,7 @@
           "tag": "clients/v0.5.0"
         },
         "0.6.0": {
-          "commit": "7dc3c5c",
+          "commit": "bd9b7a2",
           "notes": "System Packages: read model em DB com reconciliação a partir do JSON operacional, catálogo GitHub com `notes`, lifecycle de serviços, resolver GraphQL aditivo, runtime Docker/systemd, footer e tela de pacotes no front.",
           "platforms": {
             "amd64-linux": {
@@ -239,27 +239,27 @@
                   {
                     "name": "provedorx-clients-v0.6.0-amd64-linux",
                     "platform": "amd64-linux",
-                    "sha256": "8c9891a0d6c2076c8ea8a7cdaa190c9a61c07ae1f018b6bd4b177763f37d4640"
+                    "sha256": "ecce642aa6193c06015459aa276a4a898a870201382545534f3d9d2c15b026e3"
                   }
                 ],
-                "build_time": "2026-11-30T09:09:00Z",
+                "build_time": "2026-11-30T16:45:22Z",
                 "capabilities": [
                   "panel.clients",
                   "clients.read",
                   "clients.write"
                 ],
-                "commit": "7dc3c5c8",
+                "commit": "bd9b7a22",
                 "depends_on": [
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-30T09:09:00Z",
+                "published_at": "2026-11-30T16:45:22Z",
                 "schema_version": "1",
                 "service": "clients",
-                "tag": "release-2026.11.30-7dc3c5c",
+                "tag": "release-2026.11.30-bd9b7a2",
                 "version": "0.6.0"
               },
-              "sha256": "8c9891a0d6c2076c8ea8a7cdaa190c9a61c07ae1f018b6bd4b177763f37d4640"
+              "sha256": "ecce642aa6193c06015459aa276a4a898a870201382545534f3d9d2c15b026e3"
             },
             "arm64-linux": {
               "artifact": "provedorx-clients-v0.6.0-arm64-linux",
@@ -322,8 +322,8 @@
               "sha256": "06e923b1f3d052cdf177ed106e720c4e615b6b8aea3c63330b55f26e88211937"
             }
           },
-          "published_at": "2026-11-30T09:09:01Z",
-          "tag": "release-2026.11.30-7dc3c5c"
+          "published_at": "2026-11-30T16:45:24Z",
+          "tag": "release-2026.11.30-bd9b7a2"
         }
       }
     },
@@ -348,7 +348,7 @@
           "tag": "contracts/v0.1.0"
         },
         "0.3.0": {
-          "commit": "7dc3c5c",
+          "commit": "bd9b7a2",
           "notes": "System Packages: read model em DB com reconciliação a partir do JSON operacional, catálogo GitHub com `notes`, lifecycle de serviços, resolver GraphQL aditivo, runtime Docker/systemd, footer e tela de pacotes no front.",
           "platforms": {
             "amd64-linux": {
@@ -359,27 +359,27 @@
                   {
                     "name": "provedorx-contracts-v0.3.0-amd64-linux",
                     "platform": "amd64-linux",
-                    "sha256": "51d80786646701c2f0d81f3f6ca0a288cb1d934bc1c5fa96a3b5e4019b69205c"
+                    "sha256": "0e3a5ae0ca2a65a8b23494f135578c797632ee5ca1abffcdc9a5808dd42b6be6"
                   }
                 ],
-                "build_time": "2026-11-30T09:09:00Z",
+                "build_time": "2026-11-30T16:45:22Z",
                 "capabilities": [
                   "panel.contracts",
                   "contracts.read"
                 ],
-                "commit": "7dc3c5c8",
+                "commit": "bd9b7a22",
                 "depends_on": [
                   "gateway",
                   "clients"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-30T09:09:00Z",
+                "published_at": "2026-11-30T16:45:22Z",
                 "schema_version": "1",
                 "service": "contracts",
-                "tag": "release-2026.11.30-7dc3c5c",
+                "tag": "release-2026.11.30-bd9b7a2",
                 "version": "0.3.0"
               },
-              "sha256": "51d80786646701c2f0d81f3f6ca0a288cb1d934bc1c5fa96a3b5e4019b69205c"
+              "sha256": "0e3a5ae0ca2a65a8b23494f135578c797632ee5ca1abffcdc9a5808dd42b6be6"
             },
             "arm64-linux": {
               "artifact": "provedorx-contracts-v0.3.0-arm64-linux",
@@ -442,8 +442,8 @@
               "sha256": "a40def896c07b3e9fa723066d8e8b8a8f49a227357cdf35a137677c0ec54c0e0"
             }
           },
-          "published_at": "2026-11-30T09:09:01Z",
-          "tag": "release-2026.11.30-7dc3c5c"
+          "published_at": "2026-11-30T16:45:24Z",
+          "tag": "release-2026.11.30-bd9b7a2"
         }
       }
     },
@@ -451,7 +451,7 @@
       "latest": "0.1.0",
       "versions": {
         "0.1.0": {
-          "commit": "7dc3c5c",
+          "commit": "bd9b7a2",
           "notes": "System Packages: read model em DB com reconciliação a partir do JSON operacional, catálogo GitHub com `notes`, lifecycle de serviços, resolver GraphQL aditivo, runtime Docker/systemd, footer e tela de pacotes no front.",
           "platforms": {
             "amd64-linux": {
@@ -462,26 +462,26 @@
                   {
                     "name": "provedorx-kanban-v0.1.0-amd64-linux",
                     "platform": "amd64-linux",
-                    "sha256": "ff59259b2c13e2c2e71573825215c1b57c810f67086d973ad3ea6c19217ab108"
+                    "sha256": "e7fbe5aeaa648c2d3f76682dc1a961fb3b9386ccda2e8ff707eeee4b5da98f21"
                   }
                 ],
-                "build_time": "2026-11-30T09:09:00Z",
+                "build_time": "2026-11-30T16:45:22Z",
                 "capabilities": [
                   "panel.kanban",
                   "kanban.read"
                 ],
-                "commit": "7dc3c5c8",
+                "commit": "bd9b7a22",
                 "depends_on": [
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-30T09:09:00Z",
+                "published_at": "2026-11-30T16:45:22Z",
                 "schema_version": "1",
                 "service": "kanban",
-                "tag": "release-2026.11.30-7dc3c5c",
+                "tag": "release-2026.11.30-bd9b7a2",
                 "version": "0.1.0"
               },
-              "sha256": "ff59259b2c13e2c2e71573825215c1b57c810f67086d973ad3ea6c19217ab108"
+              "sha256": "e7fbe5aeaa648c2d3f76682dc1a961fb3b9386ccda2e8ff707eeee4b5da98f21"
             },
             "arm64-linux": {
               "artifact": "provedorx-kanban-v0.1.0-arm64-linux",
@@ -513,8 +513,8 @@
               "sha256": "aab4b334acf0feca448d7f3fc9bead9a288e848a101a67ec4b0e17dc2ce5c9fd"
             }
           },
-          "published_at": "2026-11-30T09:09:01Z",
-          "tag": "release-2026.11.30-7dc3c5c"
+          "published_at": "2026-11-30T16:45:24Z",
+          "tag": "release-2026.11.30-bd9b7a2"
         }
       }
     },
@@ -522,7 +522,7 @@
       "latest": "0.1.0",
       "versions": {
         "0.1.0": {
-          "commit": "7dc3c5c",
+          "commit": "bd9b7a2",
           "notes": "System Packages: read model em DB com reconciliação a partir do JSON operacional, catálogo GitHub com `notes`, lifecycle de serviços, resolver GraphQL aditivo, runtime Docker/systemd, footer e tela de pacotes no front.",
           "platforms": {
             "amd64-linux": {
@@ -533,10 +533,10 @@
                   {
                     "name": "provedorx-monitoring-v0.1.0-amd64-linux",
                     "platform": "amd64-linux",
-                    "sha256": "04d721973acb83abab25eb0d1a2d4e0f4b34836d30d49b5640d5a4622b89116a"
+                    "sha256": "0210dce31c331b979da3bb015dbe9e0beda7cb7972d4aba602ef15642117f92c"
                   }
                 ],
-                "build_time": "2026-11-30T09:09:00Z",
+                "build_time": "2026-11-30T16:45:22Z",
                 "capabilities": [
                   "monitoring.collect",
                   "monitoring.discover",
@@ -544,22 +544,22 @@
                   "monitoring.retention",
                   "monitoring.health"
                 ],
-                "commit": "7dc3c5c8",
+                "commit": "bd9b7a22",
                 "depends_on": [
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.11",
-                "published_at": "2026-11-30T09:09:00Z",
+                "published_at": "2026-11-30T16:45:22Z",
                 "schema_version": "1",
                 "service": "monitoring",
-                "tag": "release-2026.11.30-7dc3c5c",
+                "tag": "release-2026.11.30-bd9b7a2",
                 "version": "0.1.0"
               },
-              "sha256": "04d721973acb83abab25eb0d1a2d4e0f4b34836d30d49b5640d5a4622b89116a"
+              "sha256": "0210dce31c331b979da3bb015dbe9e0beda7cb7972d4aba602ef15642117f92c"
             }
           },
-          "published_at": "2026-11-30T09:09:01Z",
-          "tag": "release-2026.11.30-7dc3c5c"
+          "published_at": "2026-11-30T16:45:24Z",
+          "tag": "release-2026.11.30-bd9b7a2"
         }
       }
     },
@@ -702,7 +702,7 @@
           "tag": "tracking/v0.3.1"
         },
         "0.3.2": {
-          "commit": "7dc3c5c",
+          "commit": "bd9b7a2",
           "notes": "System Packages: read model em DB com reconciliação a partir do JSON operacional, catálogo GitHub com `notes`, lifecycle de serviços, resolver GraphQL aditivo, runtime Docker/systemd, footer e tela de pacotes no front.",
           "platforms": {
             "amd64-linux": {
@@ -713,27 +713,27 @@
                   {
                     "name": "provedorx-tracking-v0.3.2-amd64-linux",
                     "platform": "amd64-linux",
-                    "sha256": "3a49effdb9455b6472084e3fa13ee297020aa4702280dc3d2c68f6b56982a778"
+                    "sha256": "5802e4381fba84a6612cd207311464694ddf29b9cbd07693c384d363c16ea1ee"
                   }
                 ],
-                "build_time": "2026-11-30T09:09:00Z",
+                "build_time": "2026-11-30T16:45:22Z",
                 "capabilities": [
                   "panel.tracking",
                   "tracking.read",
                   "tracking.write"
                 ],
-                "commit": "7dc3c5c8",
+                "commit": "bd9b7a22",
                 "depends_on": [
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-11-30T09:09:00Z",
+                "published_at": "2026-11-30T16:45:22Z",
                 "schema_version": "1",
                 "service": "tracking",
-                "tag": "release-2026.11.30-7dc3c5c",
+                "tag": "release-2026.11.30-bd9b7a2",
                 "version": "0.3.2"
               },
-              "sha256": "3a49effdb9455b6472084e3fa13ee297020aa4702280dc3d2c68f6b56982a778"
+              "sha256": "5802e4381fba84a6612cd207311464694ddf29b9cbd07693c384d363c16ea1ee"
             },
             "arm64-linux": {
               "artifact": "provedorx-tracking-v0.3.2-arm64-linux",
@@ -771,12 +771,12 @@
               "sha256": "f06285f5080d9741266b7402169255120649a2c191f9663f3c6105412228fe8b"
             }
           },
-          "published_at": "2026-11-30T09:09:01Z",
-          "tag": "release-2026.11.30-7dc3c5c"
+          "published_at": "2026-11-30T16:45:24Z",
+          "tag": "release-2026.11.30-bd9b7a2"
         }
       }
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:09:01Z"
+  "updated_at": "2026-11-30T16:45:24Z"
 }
