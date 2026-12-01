@@ -519,7 +519,7 @@
       }
     },
     "monitoring": {
-      "latest": "0.1.0",
+      "latest": "0.2.13",
       "versions": {
         "0.1.0": {
           "commit": "bd9b7a2",
@@ -560,6 +560,46 @@
           },
           "published_at": "2026-11-30T16:48:07Z",
           "tag": "release-2026.11.30-bd9b7a2"
+        },
+        "0.2.13": {
+          "commit": "e3a9d3e3",
+          "notes": "feat(monitoring): AsyncSnmpClient, discovery loop, target implícito, audit_dashboard",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-monitoring-v0.2.13-amd64-linux",
+              "manifest": "manifest-monitoring-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-monitoring-v0.2.13-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "ea2d15af10038ed2d9e2a63a798719273c6f734672b3e30fc8e4f10a5d32e4e1"
+                  }
+                ],
+                "build_time": "2026-12-01T04:43:50Z",
+                "capabilities": [
+                  "monitoring.collect",
+                  "monitoring.discover",
+                  "monitoring.trigger",
+                  "monitoring.retention",
+                  "monitoring.health"
+                ],
+                "commit": "e3a9d3e3",
+                "depends_on": [
+                  "gateway"
+                ],
+                "min_gateway_version": "0.2.11",
+                "published_at": "2026-12-01T04:43:50Z",
+                "schema_version": "1",
+                "service": "monitoring",
+                "tag": "monitoring/v0.2.13",
+                "version": "0.2.13"
+              },
+              "sha256": "ea2d15af10038ed2d9e2a63a798719273c6f734672b3e30fc8e4f10a5d32e4e1"
+            }
+          },
+          "published_at": "2026-12-01T04:43:50Z",
+          "tag": "monitoring/v0.2.13"
         }
       }
     },
@@ -778,5 +818,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T16:48:07Z"
+  "updated_at": "2026-12-01T04:43:50Z"
 }
