@@ -130,7 +130,7 @@
           "tag": "release-2026.11.23-d82364f"
         },
         "0.2.1": {
-          "commit": "52b2c60",
+          "commit": "6bbcb66",
           "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
           "platforms": {
             "amd64-linux": {
@@ -144,7 +144,7 @@
                     "sha256": "93501abaa51f8d1ec7a9f124ee5a2af7bddea53e0130b7d67ac7b643efe3857b"
                   }
                 ],
-                "build_time": "2026-12-03T00:05:26Z",
+                "build_time": "2026-12-03T01:38:18Z",
                 "capabilities": [
                   "panel.agents",
                   "agents.chat",
@@ -152,17 +152,17 @@
                   "agents.support",
                   "bot.agent"
                 ],
-                "commit": "52b2c60d",
+                "commit": "6bbcb663",
                 "depends_on": [
                   "gateway",
                   "clients",
                   "contracts"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-12-03T00:05:26Z",
+                "published_at": "2026-12-03T01:38:18Z",
                 "schema_version": "1",
                 "service": "agents",
-                "tag": "release-2026.12.03-52b2c60",
+                "tag": "release-2026.12.03-6bbcb66",
                 "version": "0.2.1"
               },
               "sha256": "93501abaa51f8d1ec7a9f124ee5a2af7bddea53e0130b7d67ac7b643efe3857b"
@@ -202,8 +202,8 @@
               "sha256": "7eb650f567a464618c5ebaa8aa3f3a565c37496d07b74dbb980eb7cc1cc25a15"
             }
           },
-          "published_at": "2026-12-03T00:05:28Z",
-          "tag": "release-2026.12.03-52b2c60"
+          "published_at": "2026-12-03T01:38:20Z",
+          "tag": "release-2026.12.03-6bbcb66"
         }
       }
     },
@@ -228,7 +228,7 @@
           "tag": "clients/v0.5.0"
         },
         "0.6.0": {
-          "commit": "52b2c60",
+          "commit": "6bbcb66",
           "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
           "platforms": {
             "amd64-linux": {
@@ -242,21 +242,21 @@
                     "sha256": "ecce642aa6193c06015459aa276a4a898a870201382545534f3d9d2c15b026e3"
                   }
                 ],
-                "build_time": "2026-12-03T00:05:26Z",
+                "build_time": "2026-12-03T01:38:18Z",
                 "capabilities": [
                   "panel.clients",
                   "clients.read",
                   "clients.write"
                 ],
-                "commit": "52b2c60d",
+                "commit": "6bbcb663",
                 "depends_on": [
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-12-03T00:05:26Z",
+                "published_at": "2026-12-03T01:38:18Z",
                 "schema_version": "1",
                 "service": "clients",
-                "tag": "release-2026.12.03-52b2c60",
+                "tag": "release-2026.12.03-6bbcb66",
                 "version": "0.6.0"
               },
               "sha256": "ecce642aa6193c06015459aa276a4a898a870201382545534f3d9d2c15b026e3"
@@ -322,8 +322,8 @@
               "sha256": "06e923b1f3d052cdf177ed106e720c4e615b6b8aea3c63330b55f26e88211937"
             }
           },
-          "published_at": "2026-12-03T00:05:28Z",
-          "tag": "release-2026.12.03-52b2c60"
+          "published_at": "2026-12-03T01:38:20Z",
+          "tag": "release-2026.12.03-6bbcb66"
         }
       }
     },
@@ -348,7 +348,7 @@
           "tag": "contracts/v0.1.0"
         },
         "0.3.0": {
-          "commit": "52b2c60",
+          "commit": "6bbcb66",
           "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
           "platforms": {
             "amd64-linux": {
@@ -362,21 +362,21 @@
                     "sha256": "0e3a5ae0ca2a65a8b23494f135578c797632ee5ca1abffcdc9a5808dd42b6be6"
                   }
                 ],
-                "build_time": "2026-12-03T00:05:26Z",
+                "build_time": "2026-12-03T01:38:18Z",
                 "capabilities": [
                   "panel.contracts",
                   "contracts.read"
                 ],
-                "commit": "52b2c60d",
+                "commit": "6bbcb663",
                 "depends_on": [
                   "gateway",
                   "clients"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-12-03T00:05:26Z",
+                "published_at": "2026-12-03T01:38:18Z",
                 "schema_version": "1",
                 "service": "contracts",
-                "tag": "release-2026.12.03-52b2c60",
+                "tag": "release-2026.12.03-6bbcb66",
                 "version": "0.3.0"
               },
               "sha256": "0e3a5ae0ca2a65a8b23494f135578c797632ee5ca1abffcdc9a5808dd42b6be6"
@@ -442,8 +442,8 @@
               "sha256": "a40def896c07b3e9fa723066d8e8b8a8f49a227357cdf35a137677c0ec54c0e0"
             }
           },
-          "published_at": "2026-12-03T00:05:28Z",
-          "tag": "release-2026.12.03-52b2c60"
+          "published_at": "2026-12-03T01:38:20Z",
+          "tag": "release-2026.12.03-6bbcb66"
         }
       }
     },
@@ -451,7 +451,7 @@
       "latest": "0.1.0",
       "versions": {
         "0.1.0": {
-          "commit": "52b2c60",
+          "commit": "6bbcb66",
           "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
           "platforms": {
             "amd64-linux": {
@@ -465,20 +465,20 @@
                     "sha256": "e7fbe5aeaa648c2d3f76682dc1a961fb3b9386ccda2e8ff707eeee4b5da98f21"
                   }
                 ],
-                "build_time": "2026-12-03T00:05:26Z",
+                "build_time": "2026-12-03T01:38:18Z",
                 "capabilities": [
                   "panel.kanban",
                   "kanban.read"
                 ],
-                "commit": "52b2c60d",
+                "commit": "6bbcb663",
                 "depends_on": [
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-12-03T00:05:26Z",
+                "published_at": "2026-12-03T01:38:18Z",
                 "schema_version": "1",
                 "service": "kanban",
-                "tag": "release-2026.12.03-52b2c60",
+                "tag": "release-2026.12.03-6bbcb66",
                 "version": "0.1.0"
               },
               "sha256": "e7fbe5aeaa648c2d3f76682dc1a961fb3b9386ccda2e8ff707eeee4b5da98f21"
@@ -513,8 +513,8 @@
               "sha256": "aab4b334acf0feca448d7f3fc9bead9a288e848a101a67ec4b0e17dc2ce5c9fd"
             }
           },
-          "published_at": "2026-12-03T00:05:28Z",
-          "tag": "release-2026.12.03-52b2c60"
+          "published_at": "2026-12-03T01:38:20Z",
+          "tag": "release-2026.12.03-6bbcb66"
         }
       }
     },
@@ -682,7 +682,7 @@
           "tag": "release-2026.12.02-cc649f1"
         },
         "0.2.16": {
-          "commit": "52b2c60",
+          "commit": "6bbcb66",
           "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
           "platforms": {
             "amd64-linux": {
@@ -696,7 +696,7 @@
                     "sha256": "ef9f7590a05a71d8cba201d4c6a0784d1d9d6be9587a6d16fd9c12f21e03a11f"
                   }
                 ],
-                "build_time": "2026-12-03T00:05:27Z",
+                "build_time": "2026-12-03T01:38:19Z",
                 "capabilities": [
                   "monitoring.collect",
                   "monitoring.discover",
@@ -704,22 +704,22 @@
                   "monitoring.retention",
                   "monitoring.health"
                 ],
-                "commit": "52b2c60d",
+                "commit": "6bbcb663",
                 "depends_on": [
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.11",
-                "published_at": "2026-12-03T00:05:27Z",
+                "published_at": "2026-12-03T01:38:19Z",
                 "schema_version": "1",
                 "service": "monitoring",
-                "tag": "release-2026.12.03-52b2c60",
+                "tag": "release-2026.12.03-6bbcb66",
                 "version": "0.2.16"
               },
               "sha256": "ef9f7590a05a71d8cba201d4c6a0784d1d9d6be9587a6d16fd9c12f21e03a11f"
             }
           },
-          "published_at": "2026-12-03T00:05:28Z",
-          "tag": "release-2026.12.03-52b2c60"
+          "published_at": "2026-12-03T01:38:20Z",
+          "tag": "release-2026.12.03-6bbcb66"
         }
       }
     },
@@ -862,7 +862,7 @@
           "tag": "tracking/v0.3.1"
         },
         "0.3.2": {
-          "commit": "52b2c60",
+          "commit": "6bbcb66",
           "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
           "platforms": {
             "amd64-linux": {
@@ -876,21 +876,21 @@
                     "sha256": "5802e4381fba84a6612cd207311464694ddf29b9cbd07693c384d363c16ea1ee"
                   }
                 ],
-                "build_time": "2026-12-03T00:05:26Z",
+                "build_time": "2026-12-03T01:38:18Z",
                 "capabilities": [
                   "panel.tracking",
                   "tracking.read",
                   "tracking.write"
                 ],
-                "commit": "52b2c60d",
+                "commit": "6bbcb663",
                 "depends_on": [
                   "gateway"
                 ],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-12-03T00:05:26Z",
+                "published_at": "2026-12-03T01:38:18Z",
                 "schema_version": "1",
                 "service": "tracking",
-                "tag": "release-2026.12.03-52b2c60",
+                "tag": "release-2026.12.03-6bbcb66",
                 "version": "0.3.2"
               },
               "sha256": "5802e4381fba84a6612cd207311464694ddf29b9cbd07693c384d363c16ea1ee"
@@ -931,12 +931,12 @@
               "sha256": "f06285f5080d9741266b7402169255120649a2c191f9663f3c6105412228fe8b"
             }
           },
-          "published_at": "2026-12-03T00:05:28Z",
-          "tag": "release-2026.12.03-52b2c60"
+          "published_at": "2026-12-03T01:38:20Z",
+          "tag": "release-2026.12.03-6bbcb66"
         }
       }
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:05:28Z"
+  "updated_at": "2026-12-03T01:38:20Z"
 }
