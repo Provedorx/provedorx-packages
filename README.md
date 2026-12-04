@@ -1,3 +1,3 @@
 # provedorx-packages
 
-pacotes, em breve doc
+pacotes, em breve
