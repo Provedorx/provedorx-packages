@@ -207,6 +207,64 @@
         }
       }
     },
+    "chat": {
+      "latest": "0.1.1",
+      "versions": {
+        "0.1.1": {
+          "commit": "ef0c187d",
+          "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-chat-v0.1.1-amd64-linux",
+              "manifest": "manifest-chat-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-chat-v0.1.1-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "fbd74096b2a919b618fe239e6fa1a15700d023cced6bbe903f0315bdefed343b"
+                  }
+                ],
+                "build_time": "2026-12-05T18:23:59Z",
+                "capabilities": [
+                  "panel.chat",
+                  "chat.read",
+                  "chat.write"
+                ],
+                "commit": "ef0c187d",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [
+                  "evt.chat.v1.conversation.>",
+                  "evt.chat.v1.member.>",
+                  "evt.chat.v1.message.>",
+                  "evt.chat.v1.mention.>",
+                  "evt.chat.v1.agent.requested",
+                  "evt.chat.v1.agent.replied"
+                ],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [],
+                "published_at": "2026-12-05T18:23:59Z",
+                "rpc_subjects": [
+                  "svc.chat.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "chat",
+                "tag": "chat/v0.1.1",
+                "version": "0.1.1"
+              },
+              "sha256": "fbd74096b2a919b618fe239e6fa1a15700d023cced6bbe903f0315bdefed343b"
+            }
+          },
+          "published_at": "2026-12-05T18:23:59Z",
+          "tag": "chat/v0.1.1"
+        }
+      }
+    },
     "clients": {
       "latest": "0.6.0",
       "versions": {
@@ -1018,5 +1076,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T18:44:50Z"
+  "updated_at": "2026-12-05T18:23:59Z"
 }
