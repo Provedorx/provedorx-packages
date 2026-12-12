@@ -207,6 +207,63 @@
         }
       }
     },
+    "auth": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "commit": "df21a2e",
+          "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-auth-v0.1.0-amd64-linux",
+              "manifest": "manifest-auth-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-auth-v0.1.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "e9340375daa0fae5ca62655fcef33d8f53dab3fc48498cbb76fefe2fa17759ff"
+                  }
+                ],
+                "build_time": "2026-12-12T20:32:50Z",
+                "capabilities": [
+                  "auth.login",
+                  "auth.refresh",
+                  "auth.logout",
+                  "auth.verify"
+                ],
+                "commit": "df21a2ea",
+                "depends_on": [
+                  "gateway",
+                  "users",
+                  "permissions"
+                ],
+                "egress": [],
+                "essential": true,
+                "events_consumed": [],
+                "events_published": [
+                  "evt.audit.v1.event"
+                ],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [],
+                "published_at": "2026-12-12T20:32:50Z",
+                "rpc_subjects": [
+                  "svc.auth.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "auth",
+                "tag": "release-2026.12.12-df21a2e",
+                "update_only": false,
+                "version": "0.1.0"
+              },
+              "sha256": "e9340375daa0fae5ca62655fcef33d8f53dab3fc48498cbb76fefe2fa17759ff"
+            }
+          },
+          "published_at": "2026-12-12T20:32:52Z",
+          "tag": "release-2026.12.12-df21a2e"
+        }
+      }
+    },
     "chat": {
       "latest": "0.1.1",
       "versions": {
@@ -266,7 +323,7 @@
       }
     },
     "clients": {
-      "latest": "0.6.0",
+      "latest": "0.7.0",
       "versions": {
         "0.5.0": {
           "commit": "e1d86b7",
@@ -382,6 +439,57 @@
           },
           "published_at": "2026-12-03T18:44:50Z",
           "tag": "release-2026.12.03-b679c8a"
+        },
+        "0.7.0": {
+          "commit": "df21a2e",
+          "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-clients-v0.7.0-amd64-linux",
+              "manifest": "manifest-clients-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-clients-v0.7.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "9fb971e6d6d0cbcc1ad9c05431bae53fe19856e8e9556d0432355942afefa0d0"
+                  }
+                ],
+                "build_time": "2026-12-12T20:32:50Z",
+                "capabilities": [
+                  "panel.clients",
+                  "clients.read",
+                  "clients.write"
+                ],
+                "commit": "df21a2ea",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [
+                  "evt.clients.v1.>"
+                ],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [
+                  "identity"
+                ],
+                "published_at": "2026-12-12T20:32:50Z",
+                "rpc_subjects": [
+                  "svc.clients.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "clients",
+                "tag": "release-2026.12.12-df21a2e",
+                "update_only": false,
+                "version": "0.7.0"
+              },
+              "sha256": "9fb971e6d6d0cbcc1ad9c05431bae53fe19856e8e9556d0432355942afefa0d0"
+            }
+          },
+          "published_at": "2026-12-12T20:32:52Z",
+          "tag": "release-2026.12.12-df21a2e"
         }
       }
     },
@@ -861,6 +969,215 @@
         }
       }
     },
+    "permissions": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "commit": "df21a2e",
+          "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-permissions-v0.1.0-amd64-linux",
+              "manifest": "manifest-permissions-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-permissions-v0.1.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "7fdb5a2b736832970d3e1579d1597ceefb352c979beb51442eb0e02a79b6421c"
+                  }
+                ],
+                "build_time": "2026-12-12T20:32:51Z",
+                "capabilities": [],
+                "commit": "df21a2ea",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [],
+                "optional_depends_on": [],
+                "published_at": "2026-12-12T20:32:51Z",
+                "rpc_subjects": [],
+                "schema_version": "1",
+                "service": "permissions",
+                "tag": "release-2026.12.12-df21a2e",
+                "update_only": false,
+                "version": "0.1.0"
+              },
+              "sha256": "7fdb5a2b736832970d3e1579d1597ceefb352c979beb51442eb0e02a79b6421c"
+            }
+          },
+          "published_at": "2026-12-12T20:32:52Z",
+          "tag": "release-2026.12.12-df21a2e"
+        }
+      }
+    },
+    "secrets": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "commit": "df21a2e",
+          "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-secrets-v0.1.0-amd64-linux",
+              "manifest": "manifest-secrets-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-secrets-v0.1.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "cbc16ab49f4638fbfc6c89fe58a6291f3c30c3360bbcd2a7b2ce0c31f034f060"
+                  }
+                ],
+                "build_time": "2026-12-12T20:32:51Z",
+                "capabilities": [
+                  "secrets.read",
+                  "secrets.write",
+                  "secrets.delete"
+                ],
+                "commit": "df21a2ea",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [],
+                "published_at": "2026-12-12T20:32:51Z",
+                "rpc_subjects": [
+                  "svc.secrets.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "secrets",
+                "tag": "release-2026.12.12-df21a2e",
+                "update_only": false,
+                "version": "0.1.0"
+              },
+              "sha256": "cbc16ab49f4638fbfc6c89fe58a6291f3c30c3360bbcd2a7b2ce0c31f034f060"
+            }
+          },
+          "published_at": "2026-12-12T20:32:52Z",
+          "tag": "release-2026.12.12-df21a2e"
+        }
+      }
+    },
+    "settings": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "commit": "df21a2e",
+          "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-settings-v0.1.0-amd64-linux",
+              "manifest": "manifest-settings-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-settings-v0.1.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "6e052c8f7a8bddd7feae7b5ff54cbb59d290cb4c11434e8f50937298919c2b33"
+                  }
+                ],
+                "build_time": "2026-12-12T20:32:51Z",
+                "capabilities": [
+                  "settings.get",
+                  "settings.update",
+                  "settings.sections"
+                ],
+                "commit": "df21a2ea",
+                "depends_on": [
+                  "gateway",
+                  "secrets"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [
+                  "evt.settings.v1.settings.changed"
+                ],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [],
+                "published_at": "2026-12-12T20:32:51Z",
+                "rpc_subjects": [
+                  "svc.settings.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "settings",
+                "tag": "release-2026.12.12-df21a2e",
+                "update_only": false,
+                "version": "0.1.0"
+              },
+              "sha256": "6e052c8f7a8bddd7feae7b5ff54cbb59d290cb4c11434e8f50937298919c2b33"
+            }
+          },
+          "published_at": "2026-12-12T20:32:52Z",
+          "tag": "release-2026.12.12-df21a2e"
+        }
+      }
+    },
+    "storage": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "commit": "df21a2e",
+          "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-storage-v0.1.0-amd64-linux",
+              "manifest": "manifest-storage-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-storage-v0.1.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "05f3c413f423b38600b870d902b801b5e46e16a5e09761b275a39ef3e2b8f566"
+                  }
+                ],
+                "build_time": "2026-12-12T20:32:51Z",
+                "capabilities": [
+                  "storage.put",
+                  "storage.get",
+                  "storage.delete",
+                  "storage.list",
+                  "storage.head",
+                  "storage.presign-get",
+                  "storage.presign-put",
+                  "key_template.v1"
+                ],
+                "commit": "df21a2ea",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [],
+                "published_at": "2026-12-12T20:32:51Z",
+                "rpc_subjects": [
+                  "svc.storage.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "storage",
+                "tag": "release-2026.12.12-df21a2e",
+                "update_only": false,
+                "version": "0.1.0"
+              },
+              "sha256": "05f3c413f423b38600b870d902b801b5e46e16a5e09761b275a39ef3e2b8f566"
+            }
+          },
+          "published_at": "2026-12-12T20:32:52Z",
+          "tag": "release-2026.12.12-df21a2e"
+        }
+      }
+    },
     "tracking": {
       "latest": "0.3.2",
       "versions": {
@@ -1000,7 +1317,7 @@
           "tag": "tracking/v0.3.1"
         },
         "0.3.2": {
-          "commit": "b679c8a",
+          "commit": "df21a2e",
           "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
           "platforms": {
             "amd64-linux": {
@@ -1011,27 +1328,45 @@
                   {
                     "name": "provedorx-tracking-v0.3.2-amd64-linux",
                     "platform": "amd64-linux",
-                    "sha256": "5802e4381fba84a6612cd207311464694ddf29b9cbd07693c384d363c16ea1ee"
+                    "sha256": "d4eb1de249d0ce51cf44912b32078633c99f518f7c105d14dcfe173d6be5fa33"
                   }
                 ],
-                "build_time": "2026-12-03T18:44:48Z",
+                "build_time": "2026-12-12T20:32:51Z",
                 "capabilities": [
                   "panel.tracking",
                   "tracking.read",
                   "tracking.write"
                 ],
-                "commit": "b679c8a8",
+                "commit": "df21a2ea",
                 "depends_on": [
                   "gateway"
                 ],
+                "egress": [
+                  "https://api.correios.com.br",
+                  "https://apps.correios.com.br",
+                  "https://api.mercadolibre.com",
+                  "https://auth.mercadolivre.com.br",
+                  "https://api.aliexpress.com",
+                  "https://openapi.aliexpress.com",
+                  "https://openapi.jtjms-br.com",
+                  "https://api.pacotevicio.dev"
+                ],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [],
                 "min_gateway_version": "0.2.6",
-                "published_at": "2026-12-03T18:44:48Z",
+                "optional_depends_on": [],
+                "published_at": "2026-12-12T20:32:51Z",
+                "rpc_subjects": [
+                  "svc.tracking.v1.>"
+                ],
                 "schema_version": "1",
                 "service": "tracking",
-                "tag": "release-2026.12.03-b679c8a",
+                "tag": "release-2026.12.12-df21a2e",
+                "update_only": false,
                 "version": "0.3.2"
               },
-              "sha256": "5802e4381fba84a6612cd207311464694ddf29b9cbd07693c384d363c16ea1ee"
+              "sha256": "d4eb1de249d0ce51cf44912b32078633c99f518f7c105d14dcfe173d6be5fa33"
             },
             "arm64-linux": {
               "artifact": "provedorx-tracking-v0.3.2-arm64-linux",
@@ -1069,12 +1404,57 @@
               "sha256": "f06285f5080d9741266b7402169255120649a2c191f9663f3c6105412228fe8b"
             }
           },
-          "published_at": "2026-12-03T18:44:50Z",
-          "tag": "release-2026.12.03-b679c8a"
+          "published_at": "2026-12-12T20:32:52Z",
+          "tag": "release-2026.12.12-df21a2e"
+        }
+      }
+    },
+    "users": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "commit": "df21a2e",
+          "notes": "Monitoramento — alertas (pipeline completo) e gráficos (unidades, métricas, dashboards).\n\nAlertas:\n- trigger rules e rotas de alerta com CRUD e enable/disable; engine D1–D5\n- consumer de eventos + outbox Postgres; histórico de entregas com dedupe por\n  (alerta, canal, destino) e trilha de provedor\n- sinks reais: inbox APP (notifications), WhatsApp atrás de gate\n  (MONITORING_ALERT_BOT_ENABLED, permanece desligado), status page e AI (gated)\n- incidentes com acknowledgement e leitura dedicada; menus Alertas e Incidentes\n- migration PG 0007 (alert_id/dedupe_key/rule_id/event_type/provider_message_id/\n  metadata/is_test; uuid -> text) idempotente e com rollback\n\nGráficos:\n- unidade efetiva no read model, LIMIT de série recente, counter_bits\n- CRUD de métricas; dashboards com description, share e visibilidade\n- destinos APP de alerta e resolução de destinatário por nome\n- descoberta/apply canônico (if.<n>.in_bps/out_bps, wireless.signal_dbm)\n- front: página de gráficos do monitor, painel de tráfego do rádio, editor de\n  dashboards/widgets, wizard com revisão das canônicas; menu Dashboards",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-users-v0.1.0-amd64-linux",
+              "manifest": "manifest-users-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-users-v0.1.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "120b2378be7d6af74c2024ee59c93d514a5a3d2e4608528773e587e77c3ba370"
+                  }
+                ],
+                "build_time": "2026-12-12T20:32:51Z",
+                "capabilities": [],
+                "commit": "df21a2ea",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [],
+                "optional_depends_on": [],
+                "published_at": "2026-12-12T20:32:51Z",
+                "rpc_subjects": [],
+                "schema_version": "1",
+                "service": "users",
+                "tag": "release-2026.12.12-df21a2e",
+                "update_only": false,
+                "version": "0.1.0"
+              },
+              "sha256": "120b2378be7d6af74c2024ee59c93d514a5a3d2e4608528773e587e77c3ba370"
+            }
+          },
+          "published_at": "2026-12-12T20:32:52Z",
+          "tag": "release-2026.12.12-df21a2e"
         }
       }
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:23:59Z"
+  "updated_at": "2026-12-12T20:32:52Z"
 }
