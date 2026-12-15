@@ -333,6 +333,61 @@
         }
       }
     },
+    "central-logs": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "commit": "2a1975f",
+          "notes": "Central de Logs — MIG-02 (event stream):\n\n- Stream `events` (migrations 0000-0003) + leitura por RPC\n  `svc.central_logs.v1.stream.list|get`; consumidor pull\n  `central-logs-events` por stream de `CENTRAL_LOGS_EVENT_STREAMS`\n  (`source='nats'`, idempotente por `UNIQUE (source, source_id)`).\n- Backfill idempotente de `domain_events`/`event_outbox` do MySQL legado\n  (`deploy/scripts/backfill-central-events.sh`, latin1→UTF-8, 727 rows).\n- Capabilities: audit.read, audit.delete, audit.retention, events.read.\n- linux/amd64 (sha 79183971…); ativo em 10.60.1.71 e 10.60.1.130.",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-central-logs-v0.1.0-amd64-linux",
+              "manifest": "manifest-central-logs-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-central-logs-v0.1.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "79183971453520546793b3b2455545b5ec684f79134a66346b8c1b6f0024217b"
+                  }
+                ],
+                "build_time": "2026-12-15T15:58:05Z",
+                "capabilities": [
+                  "audit.read",
+                  "audit.delete",
+                  "audit.retention",
+                  "events.read"
+                ],
+                "commit": "2a1975f6",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [
+                  "evt.audit.v1.>"
+                ],
+                "events_published": [],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [],
+                "published_at": "2026-12-15T15:58:05Z",
+                "rpc_subjects": [
+                  "svc.central_logs.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "central-logs",
+                "tag": "release-2026.12.15-2a1975f",
+                "update_only": false,
+                "version": "0.1.0"
+              },
+              "sha256": "79183971453520546793b3b2455545b5ec684f79134a66346b8c1b6f0024217b"
+            }
+          },
+          "published_at": "2026-12-15T15:58:07Z",
+          "tag": "release-2026.12.15-2a1975f"
+        }
+      }
+    },
     "chat": {
       "latest": "0.1.2",
       "versions": {
@@ -1630,5 +1685,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-15T13:25:06Z"
+  "updated_at": "2026-12-15T15:58:07Z"
 }
