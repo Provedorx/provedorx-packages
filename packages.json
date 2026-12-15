@@ -1,7 +1,7 @@
 {
   "packages": {
     "agents": {
-      "latest": "0.2.1",
+      "latest": "0.2.2",
       "versions": {
         "0.1.0": {
           "commit": "614e62d",
@@ -204,6 +204,75 @@
           },
           "published_at": "2026-12-03T18:44:50Z",
           "tag": "release-2026.12.03-b679c8a"
+        },
+        "0.2.2": {
+          "commit": "351b027",
+          "notes": "Fatia T-2 — republicação do índice de pacotes (2026-12-15).\n\n- chat 0.1.2: credencial NATS resolvida da URL no connect e usuário chat na\n  ACL (98da3ed0); pacote pxpkg versionado no repo (package.toml + unit +\n  env). Instalação no host segue o padrão legado de diretório versionado.\n- clients 0.7.1: bump de versão do artefato pós-fix NATS (86967472); o\n  binário 0.7.0 já instalado no host traz a correção.\n- agents 0.2.2: publicação do artefato pós-fix já instalado no host\n  (credencial NATS da URL + ACL; 86967472).",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-agents-v0.2.2-amd64-linux",
+              "manifest": "manifest-agents-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-agents-v0.2.2-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "e70d32f94162a8f88079303e6944f52841073bd0b33d184e182a2a17921e60ca"
+                  }
+                ],
+                "build_time": "2026-12-15T13:25:05Z",
+                "capabilities": [
+                  "panel.agents",
+                  "agents.chat",
+                  "agents.admin",
+                  "agents.support",
+                  "bot.agent"
+                ],
+                "commit": "351b0270",
+                "depends_on": [
+                  "gateway",
+                  "clients",
+                  "contracts"
+                ],
+                "egress": [
+                  "https://api.openai.com",
+                  "https://api.anthropic.com",
+                  "https://generativelanguage.googleapis.com",
+                  "https://openrouter.ai",
+                  "local://127.0.0.1:11434"
+                ],
+                "essential": false,
+                "events_consumed": [
+                  "evt.bot.v1.>",
+                  "evt.billing.v1.>",
+                  "evt.contracts.v1.>",
+                  "evt.system.v1.>",
+                  "evt.chat.v1.agent.requested"
+                ],
+                "events_published": [
+                  "evt.agents.v1.>"
+                ],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [
+                  "identity",
+                  "notifications",
+                  "chat"
+                ],
+                "published_at": "2026-12-15T13:25:05Z",
+                "rpc_subjects": [
+                  "svc.agents.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "agents",
+                "tag": "release-2026.12.15-351b027",
+                "update_only": false,
+                "version": "0.2.2"
+              },
+              "sha256": "e70d32f94162a8f88079303e6944f52841073bd0b33d184e182a2a17921e60ca"
+            }
+          },
+          "published_at": "2026-12-15T13:25:06Z",
+          "tag": "release-2026.12.15-351b027"
         }
       }
     },
@@ -265,7 +334,7 @@
       }
     },
     "chat": {
-      "latest": "0.1.1",
+      "latest": "0.1.2",
       "versions": {
         "0.1.1": {
           "commit": "ef0c187d",
@@ -319,11 +388,65 @@
           },
           "published_at": "2026-12-05T18:23:59Z",
           "tag": "chat/v0.1.1"
+        },
+        "0.1.2": {
+          "commit": "351b027",
+          "notes": "Fatia T-2 — republicação do índice de pacotes (2026-12-15).\n\n- chat 0.1.2: credencial NATS resolvida da URL no connect e usuário chat na\n  ACL (98da3ed0); pacote pxpkg versionado no repo (package.toml + unit +\n  env). Instalação no host segue o padrão legado de diretório versionado.\n- clients 0.7.1: bump de versão do artefato pós-fix NATS (86967472); o\n  binário 0.7.0 já instalado no host traz a correção.\n- agents 0.2.2: publicação do artefato pós-fix já instalado no host\n  (credencial NATS da URL + ACL; 86967472).",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-chat-v0.1.2-amd64-linux",
+              "manifest": "manifest-chat-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-chat-v0.1.2-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "0895a9decb2ec08d1d77c6bcd4825e8c905dd5d46fed802bcf69d8a93ba893af"
+                  }
+                ],
+                "build_time": "2026-12-15T13:25:05Z",
+                "capabilities": [
+                  "panel.chat",
+                  "chat.read",
+                  "chat.write"
+                ],
+                "commit": "351b0270",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [
+                  "evt.chat.v1.conversation.>",
+                  "evt.chat.v1.member.>",
+                  "evt.chat.v1.message.>",
+                  "evt.chat.v1.mention.>",
+                  "evt.chat.v1.agent.requested",
+                  "evt.chat.v1.agent.replied"
+                ],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [],
+                "published_at": "2026-12-15T13:25:05Z",
+                "rpc_subjects": [
+                  "svc.chat.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "chat",
+                "tag": "release-2026.12.15-351b027",
+                "update_only": false,
+                "version": "0.1.2"
+              },
+              "sha256": "0895a9decb2ec08d1d77c6bcd4825e8c905dd5d46fed802bcf69d8a93ba893af"
+            }
+          },
+          "published_at": "2026-12-15T13:25:06Z",
+          "tag": "release-2026.12.15-351b027"
         }
       }
     },
     "clients": {
-      "latest": "0.7.0",
+      "latest": "0.7.1",
       "versions": {
         "0.5.0": {
           "commit": "e1d86b7",
@@ -490,6 +613,57 @@
           },
           "published_at": "2026-12-12T20:32:52Z",
           "tag": "release-2026.12.12-df21a2e"
+        },
+        "0.7.1": {
+          "commit": "351b027",
+          "notes": "Fatia T-2 — republicação do índice de pacotes (2026-12-15).\n\n- chat 0.1.2: credencial NATS resolvida da URL no connect e usuário chat na\n  ACL (98da3ed0); pacote pxpkg versionado no repo (package.toml + unit +\n  env). Instalação no host segue o padrão legado de diretório versionado.\n- clients 0.7.1: bump de versão do artefato pós-fix NATS (86967472); o\n  binário 0.7.0 já instalado no host traz a correção.\n- agents 0.2.2: publicação do artefato pós-fix já instalado no host\n  (credencial NATS da URL + ACL; 86967472).",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-clients-v0.7.1-amd64-linux",
+              "manifest": "manifest-clients-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-clients-v0.7.1-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "9579cba8b27c3c2d2b5c5730b3cb85fd456d667d434297b4dfcc240ef730c962"
+                  }
+                ],
+                "build_time": "2026-12-15T13:25:05Z",
+                "capabilities": [
+                  "panel.clients",
+                  "clients.read",
+                  "clients.write"
+                ],
+                "commit": "351b0270",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [
+                  "evt.clients.v1.>"
+                ],
+                "min_gateway_version": "0.2.6",
+                "optional_depends_on": [
+                  "identity"
+                ],
+                "published_at": "2026-12-15T13:25:05Z",
+                "rpc_subjects": [
+                  "svc.clients.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "clients",
+                "tag": "release-2026.12.15-351b027",
+                "update_only": false,
+                "version": "0.7.1"
+              },
+              "sha256": "9579cba8b27c3c2d2b5c5730b3cb85fd456d667d434297b4dfcc240ef730c962"
+            }
+          },
+          "published_at": "2026-12-15T13:25:06Z",
+          "tag": "release-2026.12.15-351b027"
         }
       }
     },
@@ -1456,5 +1630,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:32:52Z"
+  "updated_at": "2026-12-15T13:25:06Z"
 }
