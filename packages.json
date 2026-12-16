@@ -842,6 +842,56 @@
         }
       }
     },
+    "inventory": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "commit": "63b9839",
+          "notes": "Inventory (Estoque) 0.1.0 — app MIG-11:\n- catálogo de tipos/categorias, stock por local e requisições via\n  RPC svc.inventory.v1.* (23 subjects); auditoria em event_outbox.\n- package.toml category=optional + ui/manifest.json (display\n  \"Estoque\", group field) + ícones; .pxpkg assinado (chave Ed25519\n  release, sha e8b36634…) publicado em pxdpkg-inventory-0.1.0.\n- linux/amd64 (sha a0fdd2e1…); unit provedorx-inventory active em\n  10.60.1.71 (health 127.0.0.1:8100/health/ready).",
+          "platforms": {
+            "amd64-linux": {
+              "artifact": "provedorx-inventory-v0.1.0-amd64-linux",
+              "manifest": "manifest-inventory-amd64-linux.json",
+              "manifest_data": {
+                "assets": [
+                  {
+                    "name": "provedorx-inventory-v0.1.0-amd64-linux",
+                    "platform": "amd64-linux",
+                    "sha256": "a0fdd2e1b633c1cee42526ad77f6cd8ec230a005d4494b55e53522b22dd237cd"
+                  }
+                ],
+                "build_time": "2026-12-16T11:25:00Z",
+                "capabilities": [
+                  "panel.inventory",
+                  "inventory.read"
+                ],
+                "commit": "63b9839a",
+                "depends_on": [
+                  "gateway"
+                ],
+                "egress": [],
+                "essential": false,
+                "events_consumed": [],
+                "events_published": [],
+                "optional_depends_on": [],
+                "published_at": "2026-12-16T11:25:00Z",
+                "rpc_subjects": [
+                  "svc.inventory.v1.>"
+                ],
+                "schema_version": "1",
+                "service": "inventory",
+                "tag": "release-2026.12.16-63b9839",
+                "update_only": false,
+                "version": "0.1.0"
+              },
+              "sha256": "a0fdd2e1b633c1cee42526ad77f6cd8ec230a005d4494b55e53522b22dd237cd"
+            }
+          },
+          "published_at": "2026-12-16T11:25:01Z",
+          "tag": "release-2026.12.16-63b9839"
+        }
+      }
+    },
     "kanban": {
       "latest": "0.1.0",
       "versions": {
@@ -1685,5 +1735,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-15T15:58:07Z"
+  "updated_at": "2026-12-16T11:25:01Z"
 }
